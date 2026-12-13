@@ -8,7 +8,7 @@
 |---|---|
 | **[NEUTRON 作品頁](https://husk0521.github.io/portfolio/)** | 個人交易研究系統：350 題檢定、13 支常駐程式、桌面 App。頁面上可以自己動手看運氣怎麼騙人 |
 | **[luckcheck](https://github.com/HUSK0521/luckcheck)** | 檢查結果有多少可能是運氣的 Python 工具：區塊自助法、提早看結果的代價、檢定力、配對對照 |
-| **[stock-brief](https://github.com/HUSK0521/stock-brief)** | 每個交易日自動掃描全台股 2,300 多檔並發布網頁，[線上版](https://husk0521.github.io/stock-brief/tradelab.html) |
+| **[stock-brief](https://github.com/HUSK0521/stock-brief)** | 每個交易日自動掃描全台股 2,300 多檔並發布網頁，[線上版](https://husk0521.github.io/stock-brief/) |
 
 **常用** Python、NumPy、pandas、TypeScript、React、Tauri、GitHub Actions
 
